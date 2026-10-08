@@ -60,13 +60,7 @@
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashi-verma-302&theme=rogue" alt="Contribution Graph" />
-</p>
-
----
-
-### ✨ Fun Fact:
-
-- 🧠 I’m currently learning **Kubernetes**, **Vault**, and advanced **Terraform** patterns  
+</p> 
 
 ---
 
