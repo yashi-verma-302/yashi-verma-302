@@ -19,6 +19,7 @@ I'm a DevOps Engineer from India with about 2 years of experience building and r
 - ⚙️ Server configuration and cluster bootstrap with Ansible
 - 🔐 CI/CD pipelines with security gates (Trivy, gitleaks, SBOMs)
 - 📈 Observability with Prometheus, Grafana and Loki
+- 🤖 MLOps: experiment tracking, model versioning and model serving on Kubernetes
 
 ---
 
@@ -47,6 +48,13 @@ I'm a DevOps Engineer from India with about 2 years of experience building and r
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Loki](https://img.shields.io/badge/Loki-F2CC0C?style=for-the-badge&logo=grafana&logoColor=black)
+
+**MLOps**
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Kubeflow](https://img.shields.io/badge/Kubeflow-326CE5?style=for-the-badge&logo=kubeflow&logoColor=white)
+![DVC](https://img.shields.io/badge/DVC-13ADC7?style=for-the-badge&logo=dvc&logoColor=white)
+![KServe](https://img.shields.io/badge/KServe-1F6FEB?style=for-the-badge&logo=kubernetes&logoColor=white)
+![SageMaker](https://img.shields.io/badge/SageMaker-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
 **OS, Scripting & Data**
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
